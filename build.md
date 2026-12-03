@@ -2,11 +2,9 @@
   
 | App  | APK<br/><sup>Non-Root</sup> | Module<br/><sup>Root</sup> |  
 | :--- | :-------------------------- | :------------------------- |  
-| **YouTube**<br/><sup>`21.13.164` `Extended`</sup> | [**APK**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/63/youtube-revanced-extended-v21.13.164-arm64-v8a.apk) | [**Module**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/63/youtube-revanced-extended-module-v21.13.164-arm64-v8a.zip) |  
-| **YouTube**<br/><sup>`21.30.216` `Morphe`</sup> | [**APK**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/63/youtube-morphe-v21.30.216-arm64-v8a.apk) | [**Module**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/63/youtube-morphe-module-v21.30.216-arm64-v8a.zip) |  
-| **YouTube Music**<br/><sup>`9.15.51` `Extended`</sup> | [**APK**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/63/youtube-music-revanced-extended-v9.15.51-arm64-v8a.apk) | [**Module**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/63/youtube-music-revanced-extended-module-v9.15.51-arm64-v8a.zip) |  
-| **YouTube Music**<br/><sup>`9.30.53` `Morphe`</sup> | [**APK**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/63/youtube-music-morphe-v9.30.53-arm64-v8a.apk) | [**Module**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/63/youtube-music-morphe-module-v9.30.53-arm64-v8a.zip) |  
-| **Google Photos**<br/><sup>`7.92.0.977185651` `DeVanced`</sup> | [**APK**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/63/google-photos-devanced-v7.92.0.977185651-arm64-v8a.apk) | [**Module**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/63/google-photos-devanced-module-v7.92.0.977185651-arm64-v8a.zip) |  
+| **YouTube**<br/><sup>`21.30.216` `Morphe`</sup> | [**APK**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/64/youtube-morphe-v21.30.216-arm64-v8a.apk) | [**Module**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/64/youtube-morphe-module-v21.30.216-arm64-v8a.zip) |  
+| **YouTube Music**<br/><sup>`9.30.53` `Morphe`</sup> | [**APK**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/64/youtube-music-morphe-v9.30.53-arm64-v8a.apk) | [**Module**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/64/youtube-music-morphe-module-v9.30.53-arm64-v8a.zip) |  
+| **Google Photos**<br/><sup>`7.92.0.977185651` `DeVanced`</sup> | [**APK**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/64/google-photos-devanced-v7.92.0.977185651-arm64-v8a.apk) | [**Module**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/64/google-photos-devanced-module-v7.92.0.977185651-arm64-v8a.zip) |  
 
 ## 📌 Notes
   
@@ -18,8 +16,11 @@
 
 ## 🗒️ Changelog
   
-Patches: anddea/revanced-patches/patches-4.3.0.mpp  
-[Changelog](https://github.com/anddea/revanced-patches/releases/tag/v4.3.0)
+Patches: anddea/revanced-patches/patches-5.0.0-dev.1.reseam  
+[Changelog](https://github.com/anddea/revanced-patches/releases/tag/v5.0.0-dev.1)
+
+Patches: anddea/revanced-patches/patches-5.0.0-dev.1.reseam  
+[Changelog](https://github.com/anddea/revanced-patches/releases/tag/v5.0.0-dev.1)
 
 Patches: MorpheApp/morphe-patches/patches-2.4.0.mpp  
 [Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.4.0)
@@ -27,8 +28,8 @@ Patches: MorpheApp/morphe-patches/patches-2.4.0.mpp
 Patches: RookieEnough/De-Vanced/patches-1.6.6.mpp  
 [Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.6)
 
-CLI: MorpheApp/morphe-cli/morphe-desktop-2.4.0-all.jar    
+CLI: MorpheApp/morphe-cli/morphe-desktop-2.6.3-all.jar    
 
 Unchanged:  
-Patches: anddea/revanced-patches/patches-4.3.0.mpp  
+Patches: RookieEnough/De-Vanced/patches-1.6.6.mpp  
 Patches: MorpheApp/morphe-patches/patches-2.4.0.mpp    
