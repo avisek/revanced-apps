@@ -2,9 +2,9 @@
   
 | App  | APK<br/><sup>Non-Root</sup> | Module<br/><sup>Root</sup> |  
 | :--- | :-------------------------- | :------------------------- |  
-| **YouTube**<br/><sup>`21.35.448` `Morphe`</sup> | [**APK**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/70/youtube-morphe-v21.35.448-arm64-v8a.apk) | [**Module**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/70/youtube-morphe-module-v21.35.448-arm64-v8a.zip) |  
-| **YouTube Music**<br/><sup>`9.35.54` `Morphe`</sup> | [**APK**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/70/youtube-music-morphe-v9.35.54-arm64-v8a.apk) | [**Module**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/70/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip) |  
-| **Google Photos**<br/><sup>`7.92.0.977185651` `DeVanced`</sup> | [**APK**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/70/google-photos-devanced-v7.92.0.977185651-arm64-v8a.apk) | [**Module**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/70/google-photos-devanced-module-v7.92.0.977185651-arm64-v8a.zip) |  
+| **YouTube**<br/><sup>`21.35.448` `Morphe`</sup> | [**APK**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/71/youtube-morphe-v21.35.448-arm64-v8a.apk) | [**Module**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/71/youtube-morphe-module-v21.35.448-arm64-v8a.zip) |  
+| **YouTube Music**<br/><sup>`9.35.54` `Morphe`</sup> | [**APK**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/71/youtube-music-morphe-v9.35.54-arm64-v8a.apk) | [**Module**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/71/youtube-music-morphe-module-v9.35.54-arm64-v8a.zip) |  
+| **Google Photos**<br/><sup>`8.2.1.1030128190` `DeVanced`</sup> | [**APK**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/71/google-photos-devanced-v8.2.1.1030128190-arm64-v8a.apk) | [**Module**<br/><sup>arm64-v8a</sup>](https://github.com/avisek/revanced-apps/releases/download/71/google-photos-devanced-module-v8.2.1.1030128190-arm64-v8a.zip) |  
 
 ## 📌 Notes
   
@@ -16,16 +16,19 @@
 
 ## 🗒️ Changelog
   
-Patches: anddea/revanced-patches/patches-5.0.0-dev.6.reseam  
-[Changelog](https://github.com/anddea/revanced-patches/releases/tag/v5.0.0-dev.6)
+Patches: anddea/revanced-patches/patches-5.0.0-dev.7.reseam  
+[Changelog](https://github.com/anddea/revanced-patches/releases/tag/v5.0.0-dev.7)
 
-Patches: anddea/revanced-patches/patches-5.0.0-dev.6.reseam  
-[Changelog](https://github.com/anddea/revanced-patches/releases/tag/v5.0.0-dev.6)
+Patches: anddea/revanced-patches/patches-5.0.0-dev.7.reseam  
+[Changelog](https://github.com/anddea/revanced-patches/releases/tag/v5.0.0-dev.7)
 
 Patches: MorpheApp/morphe-patches/patches-2.7.0.mpp  
 [Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.7.0)
 
-Patches: RookieEnough/De-Vanced/patches-1.6.7.mpp  
-[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.7)
+Patches: RookieEnough/De-Vanced/patches-1.7.0.mpp  
+[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.7.0)
 
 CLI: MorpheApp/morphe-cli/morphe-desktop-2.8.0-all.jar    
+
+Unchanged:  
+Patches: MorpheApp/morphe-patches/patches-2.7.0.mpp    
